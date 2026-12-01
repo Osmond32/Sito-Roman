@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ChevronDown, HelpCircle } from 'lucide-react';
+import { RightBotanicalSprig, RightPeachWave } from './OrganicDecor';
 
 const faqs = [
   {
@@ -37,8 +38,12 @@ const FAQ = () => {
   };
 
   return (
-    <section id="faq" className="py-16 sm:py-20 lg:py-24 px-6 bg-cream-50">
-      <div className="max-w-4xl mx-auto space-y-12">
+    <section id="faq" className="relative overflow-hidden py-16 sm:py-20 lg:py-24 px-6 bg-cream-50">
+      {/* Organic peach & botanical corner accents */}
+      <RightPeachWave className="hidden md:block absolute right-0 bottom-4 w-32 lg:w-44 opacity-80" />
+      <RightBotanicalSprig className="hidden lg:block absolute right-4 bottom-0 w-28 xl:w-36" />
+
+      <div className="relative z-10 max-w-4xl mx-auto space-y-12">
         <div className="text-center space-y-4">
           <span className="text-xs font-semibold tracking-[0.2em] uppercase text-olive-700 bg-sage-100/90 px-3.5 py-1.5 rounded-full inline-flex items-center gap-1.5">
             <HelpCircle size={14} />

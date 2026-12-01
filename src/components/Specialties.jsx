@@ -2,6 +2,7 @@ import React from 'react';
 import coupleImg from '../assets/domaine-couple.jpg';
 import adolescentsImg from '../assets/domaine-adolescents.jpg';
 import sexualiteImg from '../assets/domaine-sexualite.jpg';
+import { LeftPeachPebble, RightSageCluster } from './OrganicDecor';
 
 const domains = [
   {
@@ -33,15 +34,9 @@ const Specialties = () => {
       id="specialites"
       className="relative overflow-hidden bg-cream-50 py-16 sm:py-20 lg:py-24 px-6"
     >
-      {/* Subtle organic background accents matching the botanical direction */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -left-24 top-1/2 -translate-y-1/2 w-64 h-64 rounded-full bg-peach-200/35 blur-3xl"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 top-1/3 w-72 h-72 rounded-full bg-sage-200/35 blur-3xl"
-      />
+      {/* Organic colored edge shapes matching the mockup */}
+      <LeftPeachPebble className="hidden sm:block absolute left-0 top-8 w-24 md:w-32 lg:w-40" />
+      <RightSageCluster className="hidden md:block absolute right-0 -top-6 w-36 lg:w-48 opacity-85" />
 
       <div className="relative max-w-7xl mx-auto space-y-12">
         {/* Heading flanked by delicate horizontal lines */}

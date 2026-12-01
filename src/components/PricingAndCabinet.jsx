@@ -3,6 +3,7 @@ import { MapPin, Clock, Train, Video, ExternalLink, Calendar, ArrowRight } from 
 import studioMainImg from '../assets/Studio.jpeg';
 import studio1Img from '../assets/studio 1.jpeg';
 import studio2Img from '../assets/studio 2.jpeg';
+import { LeftSagePebble, RightPeachWave } from './OrganicDecor';
 
 const RESALIB_URL =
   'https://www.resalib.fr/praticien/138450-romane-de-fresnoye-sexotherapeute-lille';
@@ -40,7 +41,11 @@ const PricingAndCabinet = () => {
 
   return (
     <section id="cabinet" className="py-16 sm:py-20 lg:py-24 px-4 sm:px-6 bg-cream-50 relative overflow-hidden">
-      <div className="max-w-7xl mx-auto space-y-16 sm:space-y-20">
+      {/* Organic edge accents */}
+      <RightPeachWave className="hidden lg:block absolute right-0 top-[44%] w-36 xl:w-44 opacity-85" />
+      <LeftSagePebble className="hidden lg:block absolute left-0 bottom-12 w-32 xl:w-40 opacity-80" />
+
+      <div className="relative z-10 max-w-7xl mx-auto space-y-16 sm:space-y-20">
         {/* Organic Olive Banner matching the design mockup */}
         <div className="relative">
           {/* Soft peach organic glow peeking on the left */}

@@ -1,5 +1,6 @@
 import { ArrowRight, MapPin, Award } from 'lucide-react';
 import profileImg from '../assets/profilo.jpeg';
+import { RightSageCluster } from './OrganicDecor';
 
 const Profile = () => {
   return (
@@ -7,11 +8,8 @@ const Profile = () => {
       id="profil"
       className="relative overflow-hidden bg-cream-50 py-16 sm:py-20 lg:py-24 px-6"
     >
-      {/* Subtle organic background accent on the right */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute -right-24 top-1/2 -translate-y-1/2 w-72 h-72 rounded-full bg-sage-200/35 blur-3xl"
-      />
+      {/* Organic layered sage shapes peeking from the right edge */}
+      <RightSageCluster className="hidden md:block absolute right-0 top-1/2 -translate-y-1/2 w-44 lg:w-56 xl:w-64 opacity-90" />
 
       <div className="relative max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-center">
         {/* Left: Profile portrait with soft organic framing */}
