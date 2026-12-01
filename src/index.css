@@ -24,6 +24,20 @@
   --color-line: #EEDFD3;
   --color-line-soft: #E5D9CD;
 
+  /* Organic botanical palette (new design direction) */
+  --color-cream-50: #FDF1E5;
+  --color-cream-100: #F6E7D7;
+  --color-peach-100: #F8E5D3;
+  --color-peach-200: #F0CFAF;
+  --color-sage-100: #E4E4D1;
+  --color-sage-200: #CFD3BC;
+  --color-olive-500: #728258;
+  --color-olive-600: #66754D;
+  --color-olive-700: #55633F;
+  --color-olive-900: #2C3323;
+  --color-olive-muted: #5C6352;
+  --color-olive-line: #E8E0D2;
+
   /* Type scale */
   --font-display: "Playfair Display", Georgia, serif;
   --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
