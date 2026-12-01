@@ -4,6 +4,7 @@ import studioMainImg from '../assets/Studio.jpeg';
 import studio1Img from '../assets/studio 1.jpeg';
 import studio2Img from '../assets/studio 2.jpeg';
 import { LeftSagePebble, RightPeachWave } from './OrganicDecor';
+import Reveal from './Reveal';
 
 const RESALIB_URL =
   'https://www.resalib.fr/praticien/138450-romane-de-fresnoye-sexotherapeute-lille';
@@ -47,7 +48,7 @@ const PricingAndCabinet = () => {
 
       <div className="relative z-10 max-w-7xl mx-auto space-y-16 sm:space-y-20">
         {/* Organic Olive Banner matching the design mockup */}
-        <div className="relative">
+        <Reveal className="relative">
           {/* Soft peach organic glow peeking on the left */}
           <div
             aria-hidden="true"
@@ -60,7 +61,7 @@ const PricingAndCabinet = () => {
             viewBox="0 0 120 180"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
-            className="hidden md:block pointer-events-none absolute -left-8 -top-8 w-24 h-36 text-olive-700/70 z-20"
+            className="hidden md:block pointer-events-none absolute -left-8 -top-8 w-24 h-36 text-olive-700/70 z-20 origin-bottom-left animate-sway-slow"
           >
             <path
               d="M22 170C36 125 46 80 56 16"
@@ -139,9 +140,10 @@ const PricingAndCabinet = () => {
               </div>
             </div>
           </div>
-        </div>
+        </Reveal>
 
         {/* Studio Showcase: Foto dello studio + Dettagli */}
+        <Reveal>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center bg-[#F6E1CD]/80 p-6 sm:p-10 md:p-12 rounded-[2rem] sm:rounded-[2.5rem] border border-peach-200/70 shadow-[0_18px_42px_-24px_rgba(44,51,35,0.14)]">
           {/* Riquadro Foto a scorrimento automatico */}
           <div className="lg:col-span-7">
@@ -238,8 +240,10 @@ const PricingAndCabinet = () => {
             </div>
           </div>
         </div>
+        </Reveal>
 
         {/* Tarifs & Modalités */}
+        <Reveal>
         <div id="tarifs" className="pt-4">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             <div className="lg:col-span-5 space-y-5">
@@ -323,6 +327,7 @@ const PricingAndCabinet = () => {
             </div>
           </div>
         </div>
+        </Reveal>
       </div>
     </section>
   );

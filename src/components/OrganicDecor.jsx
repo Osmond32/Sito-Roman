@@ -10,7 +10,7 @@ export const RightSageCluster = ({ className = '' }) => (
     viewBox="0 0 260 360"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    className={`pointer-events-none select-none ${className}`}
+    className={`pointer-events-none select-none animate-float-slow ${className}`}
   >
     {/* Upper pale sage organic lobe */}
     <path
@@ -42,7 +42,7 @@ export const LeftPeachPebble = ({ className = '' }) => (
     viewBox="0 0 180 260"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    className={`pointer-events-none select-none ${className}`}
+    className={`pointer-events-none select-none animate-float-slow ${className}`}
   >
     <path
       d="M0 24C52 34 104 68 112 118C120 172 72 224 0 242V24Z"
@@ -66,7 +66,7 @@ export const RightPeachWave = ({ className = '' }) => (
     viewBox="0 0 200 280"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    className={`pointer-events-none select-none ${className}`}
+    className={`pointer-events-none select-none animate-float-slow ${className}`}
   >
     <path
       d="M200 26C142 36 88 82 82 144C76 202 126 248 200 260V26Z"
@@ -90,7 +90,7 @@ export const LeftSagePebble = ({ className = '' }) => (
     viewBox="0 0 190 260"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    className={`pointer-events-none select-none ${className}`}
+    className={`pointer-events-none select-none animate-float-slow ${className}`}
   >
     <path
       d="M0 30C58 38 110 78 116 134C122 188 74 232 0 244V30Z"
@@ -114,7 +114,7 @@ export const RightBotanicalSprig = ({ className = '' }) => (
     viewBox="0 0 150 200"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    className={`pointer-events-none select-none text-olive-700/70 ${className}`}
+    className={`pointer-events-none select-none text-olive-700/70 origin-bottom-right animate-sway-slow ${className}`}
   >
     <path
       d="M142 188C112 140 88 88 74 18"

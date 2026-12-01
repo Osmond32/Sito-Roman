@@ -1,4 +1,5 @@
 import { Compass, HeartHandshake, MessageCircleHeart } from 'lucide-react';
+import Reveal from './Reveal';
 
 const values = [
   {
@@ -29,8 +30,9 @@ const ValuesStrip = () => {
           {values.map((item, idx) => {
             const Icon = item.icon;
             return (
-              <div
+              <Reveal
                 key={item.line1}
+                delay={idx * 120}
                 className="relative flex flex-col items-center text-center px-6 py-2 group"
               >
                 {/* Vertical hairline divider on tablet/desktop */}
@@ -51,7 +53,7 @@ const ValuesStrip = () => {
                   <span className="block">{item.line1}</span>
                   <span className="block">{item.line2}</span>
                 </p>
-              </div>
+              </Reveal>
             );
           })}
         </div>

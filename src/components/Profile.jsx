@@ -1,6 +1,7 @@
 import { ArrowRight, MapPin, Award } from 'lucide-react';
 import profileImg from '../assets/profilo.jpeg';
 import { RightSageCluster } from './OrganicDecor';
+import Reveal from './Reveal';
 
 const Profile = () => {
   return (
@@ -13,7 +14,7 @@ const Profile = () => {
 
       <div className="relative max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 lg:gap-16 items-center">
         {/* Left: Profile portrait with soft organic framing */}
-        <div className="md:col-span-5 flex justify-center md:justify-start">
+        <Reveal className="md:col-span-5 flex justify-center md:justify-start">
           <div className="relative w-full max-w-[340px] sm:max-w-[380px]">
             {/* Soft peach & sage organic accents behind the portrait */}
             <div
@@ -34,10 +35,10 @@ const Profile = () => {
               />
             </div>
           </div>
-        </div>
+        </Reveal>
 
         {/* Right: Brief presentation */}
-        <div className="md:col-span-7 space-y-5 text-center md:text-left">
+        <Reveal delay={140} className="md:col-span-7 space-y-5 text-center md:text-left">
           
 
           <div className="space-y-2">
@@ -87,7 +88,7 @@ const Profile = () => {
               />
             </a>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );

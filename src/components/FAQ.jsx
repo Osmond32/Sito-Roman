@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { RightBotanicalSprig, RightPeachWave } from './OrganicDecor';
+import Reveal from './Reveal';
 
 const faqs = [
   {
@@ -44,7 +45,7 @@ const FAQ = () => {
       <RightBotanicalSprig className="hidden lg:block absolute right-4 bottom-0 w-28 xl:w-36" />
 
       <div className="relative z-10 max-w-4xl mx-auto space-y-12">
-        <div className="text-center space-y-4">
+        <Reveal className="text-center space-y-4">
           <span className="text-xs font-semibold tracking-[0.2em] uppercase text-olive-700 bg-sage-100/90 px-3.5 py-1.5 rounded-full inline-flex items-center gap-1.5">
             <HelpCircle size={14} />
             <span>Questions Fréquentes</span>
@@ -55,48 +56,51 @@ const FAQ = () => {
           <p className="text-sm sm:text-base text-olive-muted leading-relaxed max-w-2xl mx-auto">
             Des réponses claires pour aborder votre première consultation en toute sérénité.
           </p>
-        </div>
+        </Reveal>
 
         <div className="space-y-3.5">
           {faqs.map((faq, index) => {
             const isOpen = openIndex === index;
             return (
-              <div
-                key={faq.question}
-                className={`bg-white/80 rounded-2xl border overflow-hidden transition-all duration-200 shadow-[0_8px_24px_-16px_rgba(44,51,35,0.1)] ${
-                  isOpen ? 'border-olive-600/40' : 'border-olive-line hover:border-peach-200'
-                }`}
-              >
-                <button
-                  type="button"
-                  onClick={() => toggle(index)}
-                  className="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 cursor-pointer focus:outline-none"
-                  aria-expanded={isOpen}
-                >
-                  <span className="font-display font-medium text-olive-900 text-base sm:text-lg">
-                    {faq.question}
-                  </span>
-                  <div
-                    className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 transition-all duration-200 ${
-                      isOpen
-                        ? 'bg-olive-600 text-cream-50 rotate-180'
-                        : 'bg-peach-100/90 text-olive-700'
-                    }`}
-                  >
-                    <ChevronDown size={18} />
-                  </div>
-                </button>
-
+              <Reveal key={faq.question} delay={index * 70}>
                 <div
-                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
-                    isOpen ? 'max-h-[800px] opacity-100' : 'max-h-0 opacity-0'
+                  className={`bg-white/80 rounded-2xl border overflow-hidden transition-all duration-300 shadow-[0_8px_24px_-16px_rgba(44,51,35,0.1)] ${
+                    isOpen ? 'border-olive-600/40' : 'border-olive-line hover:border-peach-200'
                   }`}
                 >
-                  <p className="px-6 pb-6 text-olive-900/80 text-sm sm:text-base leading-relaxed border-t border-olive-line/60 pt-4">
-                    {faq.answer}
-                  </p>
+                  <button
+                    type="button"
+                    onClick={() => toggle(index)}
+                    className="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 cursor-pointer focus:outline-none"
+                    aria-expanded={isOpen}
+                  >
+                    <span className="font-display font-medium text-olive-900 text-base sm:text-lg">
+                      {faq.question}
+                    </span>
+                    <div
+                      className={`w-9 h-9 rounded-full flex items-center justify-center shrink-0 transition-all duration-300 ${
+                        isOpen
+                          ? 'bg-olive-600 text-cream-50 rotate-180'
+                          : 'bg-peach-100/90 text-olive-700'
+                      }`}
+                    >
+                      <ChevronDown size={18} />
+                    </div>
+                  </button>
+
+                  <div
+                    className={`grid transition-[grid-template-rows,opacity] duration-300 ease-out ${
+                      isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                    }`}
+                  >
+                    <div className="overflow-hidden">
+                      <p className="px-6 pb-6 text-olive-900/80 text-sm sm:text-base leading-relaxed border-t border-olive-line/60 pt-4">
+                        {faq.answer}
+                      </p>
+                    </div>
+                  </div>
                 </div>
-              </div>
+              </Reveal>
             );
           })}
         </div>

@@ -1,5 +1,6 @@
 import React from 'react';
 import { HeartHandshake, Award, ShieldCheck, ArrowRight } from 'lucide-react';
+import Reveal from './Reveal';
 
 const pillars = [
   {
@@ -24,6 +25,7 @@ const Approach = () => {
     <section id="approche" className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 bg-cream-50 relative overflow-hidden">
       <div className="max-w-7xl mx-auto">
         {/* Soft rounded framing box to break page monotony */}
+        <Reveal>
         <div className="rounded-[2rem] sm:rounded-[2.5rem] bg-[#F6E1CD]/85 border border-peach-200/70 px-6 py-10 sm:px-10 sm:py-14 lg:px-14 lg:py-16 shadow-[0_18px_42px_-24px_rgba(44,51,35,0.14)]">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left: Mon Approche text — occupies 7 cols */}
@@ -73,27 +75,27 @@ const Approach = () => {
 
             {/* Right: Pillars — occupies 5 cols with subtle divider on desktop */}
             <div className="lg:col-span-5 flex flex-col gap-4 lg:border-l lg:border-peach-200/90 lg:pl-10">
-              {pillars.map((p) => (
-                <div
-                  key={p.title}
-                  className="group flex gap-4 p-5 sm:p-6 bg-cream-50/90 rounded-2xl border border-olive-line/80 shadow-[0_6px_20px_-10px_rgba(44,51,35,0.08)] hover:shadow-[0_14px_28px_-12px_rgba(44,51,35,0.14)] hover:border-olive-600/35 transition-all duration-300"
-                >
-                  <div className="w-11 h-11 rounded-full bg-sage-100/90 group-hover:bg-sage-200/80 flex items-center justify-center text-olive-700 shrink-0 transition-colors">
-                    <p.icon size={21} strokeWidth={1.65} />
+              {pillars.map((p, idx) => (
+                <Reveal key={p.title} delay={120 + idx * 110}>
+                  <div className="group flex gap-4 p-5 sm:p-6 bg-cream-50/90 rounded-2xl border border-olive-line/80 shadow-[0_6px_20px_-10px_rgba(44,51,35,0.08)] hover:shadow-[0_14px_28px_-12px_rgba(44,51,35,0.14)] hover:border-olive-600/35 hover:-translate-y-0.5 transition-all duration-300">
+                    <div className="w-11 h-11 rounded-full bg-sage-100/90 group-hover:bg-sage-200/80 flex items-center justify-center text-olive-700 shrink-0 transition-colors">
+                      <p.icon size={21} strokeWidth={1.65} />
+                    </div>
+                    <div>
+                      <h3 className="font-display font-medium text-olive-900 text-base sm:text-lg mb-1">
+                        {p.title}
+                      </h3>
+                      <p className="text-xs sm:text-sm text-olive-muted leading-relaxed">
+                        {p.text}
+                      </p>
+                    </div>
                   </div>
-                  <div>
-                    <h3 className="font-display font-medium text-olive-900 text-base sm:text-lg mb-1">
-                      {p.title}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-olive-muted leading-relaxed">
-                      {p.text}
-                    </p>
-                  </div>
-                </div>
+                </Reveal>
               ))}
             </div>
           </div>
         </div>
+        </Reveal>
       </div>
     </section>
   );

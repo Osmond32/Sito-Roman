@@ -22,25 +22,25 @@ const Hero = () => {
 
       {/* Hero content */}
       <div className="relative max-w-7xl mx-auto px-6 py-20 sm:py-24 lg:py-28 min-h-[460px] lg:min-h-[540px] flex items-center">
-        <div className="max-w-xl space-y-6 animate-fade-up">
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.6rem] text-olive-900 font-normal leading-[1.12] tracking-[-0.02em]">
+        <div className="max-w-xl space-y-6">
+          <h1 className="animate-fade-up font-display text-4xl sm:text-5xl lg:text-[3.6rem] text-olive-900 font-normal leading-[1.12] tracking-[-0.02em]">
             La sexualité ne se résume pas au corps
             <br />
              et aux rapports sexuels
           </h1>
 
-          <p className="text-base sm:text-lg lg:text-[1.2rem] text-olive-900/85 font-normal leading-relaxed max-w-md">
+          <p className="animate-fade-up animation-delay-100 text-base sm:text-lg lg:text-[1.2rem] text-olive-900/85 font-normal leading-relaxed max-w-md">
             La sexothérapie permet d’aborder ces difficultés dans un cadre d’écoute, 
             <br />
             de dialogue et de respect, sans jugement ni idées préconçues.
           </p>
 
-          <div className="pt-2">
+          <div className="pt-2 animate-fade-up animation-delay-200">
             <a
               href={RESALIB_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-3 bg-olive-600 hover:bg-olive-700 text-cream-50 px-7 py-3.5 rounded-full text-sm sm:text-[15px] font-medium shadow-[0_8px_22px_-8px_rgba(85,99,63,0.5)] hover:shadow-[0_12px_26px_-8px_rgba(85,99,63,0.6)] transition-all duration-300"
+              className="group inline-flex items-center gap-3 bg-olive-600 hover:bg-olive-700 hover:-translate-y-0.5 active:translate-y-0 text-cream-50 px-7 py-3.5 rounded-full text-sm sm:text-[15px] font-medium shadow-[0_8px_22px_-8px_rgba(85,99,63,0.5)] hover:shadow-[0_12px_26px_-8px_rgba(85,99,63,0.6)] transition-all duration-300"
             >
               <span>Prendre rendez-vous</span>
               <ArrowRight

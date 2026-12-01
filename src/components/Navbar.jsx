@@ -102,7 +102,30 @@ const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 12);
+    const sectionIds = navLinks
+      .map((l) => l.href)
+      .filter((href) => href.startsWith('#') && href.length > 1)
+      .map((href) => href.slice(1));
+
+    const onScroll = () => {
+      setScrolled(window.scrollY > 12);
+
+      const scrollOffset = window.scrollY + 180;
+      let current = '#';
+
+      for (const id of sectionIds) {
+        const el = document.getElementById(id);
+        if (el) {
+          const top = el.getBoundingClientRect().top + window.scrollY;
+          if (scrollOffset >= top) {
+            current = `#${id}`;
+          }
+        }
+      }
+
+      setActiveHref(current);
+    };
+
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
