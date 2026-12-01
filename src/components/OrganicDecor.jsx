@@ -12,22 +12,22 @@ export const RightSageCluster = ({ className = '' }) => (
     xmlns="http://www.w3.org/2000/svg"
     className={`pointer-events-none select-none animate-float-slow ${className}`}
   >
-    {/* Upper pale sage organic lobe */}
+    {/* Upper pale apricot organic lobe */}
     <path
       d="M260 22C210 18 162 56 150 108C138 160 168 206 218 218C234 222 248 220 260 214V22Z"
-      fill="#D7DEC4"
+      fill="#FADCC1"
       fillOpacity="0.82"
     />
-    {/* Lower deeper olive-sage organic wing */}
+    {/* Lower warm soft orange organic wing */}
     <path
       d="M260 148C214 146 156 154 106 168C64 180 44 208 62 232C82 258 144 244 176 266C208 288 226 330 260 346V148Z"
-      fill="#B8C49E"
+      fill="#F2BE94"
       fillOpacity="0.72"
     />
-    {/* Subtle overlapping deeper sage accent */}
+    {/* Subtle overlapping deeper apricot accent */}
     <path
       d="M260 198C226 196 192 214 182 246C174 272 198 304 260 322V198Z"
-      fill="#9AA97F"
+      fill="#E49D6E"
       fillOpacity="0.45"
     />
   </svg>
@@ -94,13 +94,13 @@ export const LeftSagePebble = ({ className = '' }) => (
   >
     <path
       d="M0 30C58 38 110 78 116 134C122 188 74 232 0 244V30Z"
-      fill="#D7DEC4"
-      fillOpacity="0.7"
+      fill="#FADCC1"
+      fillOpacity="0.75"
     />
     <path
       d="M0 102C42 108 76 136 80 172C84 206 50 232 0 240V102Z"
-      fill="#B8C49E"
-      fillOpacity="0.4"
+      fill="#F0B98D"
+      fillOpacity="0.45"
     />
   </svg>
 );
@@ -127,7 +127,7 @@ export const RightBotanicalSprig = ({ className = '' }) => (
       stroke="currentColor"
       strokeWidth="1.3"
       strokeLinejoin="round"
-      fill="#E4E4D1"
+      fill="#F7DEC7"
       fillOpacity="0.5"
     />
     <path
@@ -135,7 +135,7 @@ export const RightBotanicalSprig = ({ className = '' }) => (
       stroke="currentColor"
       strokeWidth="1.3"
       strokeLinejoin="round"
-      fill="#E4E4D1"
+      fill="#F7DEC7"
       fillOpacity="0.5"
     />
     <path
@@ -143,7 +143,7 @@ export const RightBotanicalSprig = ({ className = '' }) => (
       stroke="currentColor"
       strokeWidth="1.3"
       strokeLinejoin="round"
-      fill="#E4E4D1"
+      fill="#F7DEC7"
       fillOpacity="0.45"
     />
     <path
@@ -151,7 +151,7 @@ export const RightBotanicalSprig = ({ className = '' }) => (
       stroke="currentColor"
       strokeWidth="1.3"
       strokeLinejoin="round"
-      fill="#E4E4D1"
+      fill="#F7DEC7"
       fillOpacity="0.45"
     />
   </svg>

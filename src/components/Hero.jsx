@@ -40,7 +40,7 @@ const Hero = () => {
               href={RESALIB_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex items-center gap-3 bg-olive-600 hover:bg-olive-700 hover:-translate-y-0.5 active:translate-y-0 text-cream-50 px-7 py-3.5 rounded-full text-sm sm:text-[15px] font-medium shadow-[0_8px_22px_-8px_rgba(85,99,63,0.5)] hover:shadow-[0_12px_26px_-8px_rgba(85,99,63,0.6)] transition-all duration-300"
+              className="group inline-flex items-center gap-3 bg-olive-600 hover:bg-olive-700 hover:-translate-y-0.5 active:translate-y-0 text-cream-50 px-7 py-3.5 rounded-full text-sm sm:text-[15px] font-medium shadow-[0_8px_22px_-8px_rgba(163,85,46,0.5)] hover:shadow-[0_12px_26px_-8px_rgba(163,85,46,0.6)] transition-all duration-300"
             >
               <span>Prendre rendez-vous</span>
               <ArrowRight

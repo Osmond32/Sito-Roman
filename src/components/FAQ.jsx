@@ -71,7 +71,7 @@ const FAQ = () => {
                   <button
                     type="button"
                     onClick={() => toggle(index)}
-                    className="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 cursor-pointer focus:outline-none"
+                    className="w-full p-5 sm:p-6 text-left flex items-center justify-between gap-4 cursor-pointer"
                     aria-expanded={isOpen}
                   >
                     <span className="font-display font-medium text-olive-900 text-base sm:text-lg">

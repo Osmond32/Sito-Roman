@@ -16,17 +16,17 @@ const BotanicalLogo = () => (
   >
     <path
       d="M24 6C20 13 18.5 22 24 35C29.5 22 28 13 24 6Z"
-      fill="#E4E4D1"
+      fill="#F7DEC7"
       fillOpacity="0.65"
     />
     <path
       d="M24 35C16.5 31 11 24 9.5 14.5C15.5 17 20.5 23.5 24 35Z"
-      fill="#E4E4D1"
+      fill="#F7DEC7"
       fillOpacity="0.45"
     />
     <path
       d="M24 35C31.5 31 37 24 38.5 14.5C32.5 17 27.5 23.5 24 35Z"
-      fill="#E4E4D1"
+      fill="#F7DEC7"
       fillOpacity="0.45"
     />
     <path
@@ -112,7 +112,7 @@ const Footer = () => {
               href={RESALIB_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-olive-600 hover:bg-olive-700 text-cream-50 text-xs sm:text-[13px] font-medium px-5 py-2.5 rounded-full transition-colors shrink-0 shadow-[0_6px_16px_-6px_rgba(85,99,63,0.45)]"
+              className="inline-flex items-center gap-2 bg-olive-600 hover:bg-olive-700 text-cream-50 text-xs sm:text-[13px] font-medium px-5 py-2.5 rounded-full transition-colors shrink-0 shadow-[0_6px_16px_-6px_rgba(163,85,46,0.45)]"
             >
               <Calendar size={14} strokeWidth={1.9} />
               <span>Prendre rendez-vous</span>

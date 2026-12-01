@@ -24,19 +24,19 @@
   --color-line: #EEDFD3;
   --color-line-soft: #E5D9CD;
 
-  /* Organic botanical palette (new design direction) */
+  /* Organic warm apricot / delicate orange palette */
   --color-cream-50: #FDF1E5;
   --color-cream-100: #F6E7D7;
   --color-peach-100: #F8E5D3;
   --color-peach-200: #F0CFAF;
-  --color-sage-100: #E4E4D1;
-  --color-sage-200: #CFD3BC;
-  --color-olive-500: #728258;
-  --color-olive-600: #66754D;
-  --color-olive-700: #55633F;
-  --color-olive-900: #2C3323;
-  --color-olive-muted: #5C6352;
-  --color-olive-line: #E8E0D2;
+  --color-sage-100: #FCE8D5;
+  --color-sage-200: #F5CFAF;
+  --color-olive-500: #D8875B;
+  --color-olive-600: #C26E43;
+  --color-olive-700: #A3552E;
+  --color-olive-900: #3B281E;
+  --color-olive-muted: #70584A;
+  --color-olive-line: #ECD9C8;
 
   /* Type scale */
   --font-display: "Playfair Display", Georgia, serif;
@@ -57,8 +57,8 @@
 
   body {
     font-family: var(--font-body);
-    background: var(--color-sand-50);
-    color: var(--color-ink-700);
+    background: var(--color-cream-50);
+    color: var(--color-olive-900);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
   }
@@ -71,12 +71,12 @@
   }
 
   ::selection {
-    background: var(--color-terracotta-500);
+    background: var(--color-olive-600);
     color: #fff;
   }
 
   *:focus-visible {
-    outline: 2px solid var(--color-terracotta-500);
+    outline: 2px solid var(--color-olive-600);
     outline-offset: 2px;
     border-radius: 4px;
   }

@@ -24,17 +24,17 @@ const BotanicalLogo = () => (
     {/* Soft organic fill accents */}
     <path
       d="M24 6C20 13 18.5 22 24 35C29.5 22 28 13 24 6Z"
-      fill="#E4E4D1"
+      fill="#F7DEC7"
       fillOpacity="0.65"
     />
     <path
       d="M24 35C16.5 31 11 24 9.5 14.5C15.5 17 20.5 23.5 24 35Z"
-      fill="#E4E4D1"
+      fill="#F7DEC7"
       fillOpacity="0.45"
     />
     <path
       d="M24 35C31.5 31 37 24 38.5 14.5C32.5 17 27.5 23.5 24 35Z"
-      fill="#E4E4D1"
+      fill="#F7DEC7"
       fillOpacity="0.45"
     />
 
@@ -174,6 +174,7 @@ const Navbar = () => {
                 key={link.href}
                 href={link.href}
                 onClick={() => setActiveHref(link.href)}
+                aria-current={isActive ? 'page' : undefined}
                 className={`relative px-3.5 py-1.5 rounded-full transition-all duration-300 ease-out hover:-translate-y-[1px] hover:bg-peach-100/80 hover:text-olive-700 after:content-[''] after:absolute after:bottom-0.5 after:left-1/2 after:-translate-x-1/2 after:h-[2px] after:rounded-full after:bg-olive-600 after:transition-all after:duration-300 ${
                   isActive
                     ? 'font-semibold text-olive-900 bg-sage-100/70 after:w-1/2'
@@ -192,7 +193,7 @@ const Navbar = () => {
             href={RESALIB_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center gap-2.5 bg-olive-600 hover:bg-olive-700 hover:-translate-y-0.5 active:translate-y-0 text-cream-50 px-5 py-2.5 rounded-full text-[13.5px] font-medium shadow-[0_6px_18px_-6px_rgba(85,99,63,0.45)] hover:shadow-[0_10px_22px_-6px_rgba(85,99,63,0.55)] transition-all duration-300"
+            className="hidden sm:inline-flex items-center gap-2.5 bg-olive-600 hover:bg-olive-700 hover:-translate-y-0.5 active:translate-y-0 text-cream-50 px-5 py-2.5 rounded-full text-[13.5px] font-medium shadow-[0_6px_18px_-6px_rgba(163,85,46,0.45)] hover:shadow-[0_10px_22px_-6px_rgba(163,85,46,0.55)] transition-all duration-300"
           >
             <Calendar size={15} strokeWidth={1.9} className="shrink-0" />
             <span>Prendre rendez-vous</span>
@@ -201,7 +202,7 @@ const Navbar = () => {
           <button
             type="button"
             onClick={() => setOpen((prev) => !prev)}
-            className="lg:hidden text-olive-900 p-2 rounded-full hover:bg-sage-100/70 focus:outline-none transition-colors"
+            className="lg:hidden text-olive-900 p-2 rounded-full hover:bg-sage-100/70 transition-colors"
             aria-label={open ? 'Fermer le menu' : 'Ouvrir le menu'}
             aria-expanded={open}
           >

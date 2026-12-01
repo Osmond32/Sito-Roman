@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://osmond32.github.io/Sito-Roman/sitemap.xml

@@ -30,7 +30,7 @@ const Approach = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             {/* Left: Mon Approche text — occupies 7 cols */}
             <div className="lg:col-span-7 space-y-6">
-              <span className="text-xs font-semibold tracking-[0.2em] uppercase text-olive-600">
+              <span className="text-xs font-semibold tracking-[0.2em] uppercase text-olive-700">
                 Mon approche
               </span>
               <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl text-olive-900 font-normal tracking-tight leading-[1.2]">

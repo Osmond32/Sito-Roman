@@ -74,7 +74,7 @@ const PricingAndCabinet = () => {
               stroke="currentColor"
               strokeWidth="1.35"
               strokeLinejoin="round"
-              fill="#E4E4D1"
+              fill="#F7DEC7"
               fillOpacity="0.45"
             />
             <path
@@ -82,7 +82,7 @@ const PricingAndCabinet = () => {
               stroke="currentColor"
               strokeWidth="1.35"
               strokeLinejoin="round"
-              fill="#E4E4D1"
+              fill="#F7DEC7"
               fillOpacity="0.45"
             />
             <path
@@ -90,7 +90,7 @@ const PricingAndCabinet = () => {
               stroke="currentColor"
               strokeWidth="1.35"
               strokeLinejoin="round"
-              fill="#E4E4D1"
+              fill="#F7DEC7"
               fillOpacity="0.4"
             />
             <path
@@ -98,7 +98,7 @@ const PricingAndCabinet = () => {
               stroke="currentColor"
               strokeWidth="1.35"
               strokeLinejoin="round"
-              fill="#E4E4D1"
+              fill="#F7DEC7"
               fillOpacity="0.4"
             />
           </svg>
@@ -151,6 +151,8 @@ const PricingAndCabinet = () => {
               className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-[0_18px_38px_-16px_rgba(44,51,35,0.25)] border-4 border-cream-50 select-none"
               onMouseEnter={() => setIsPaused(true)}
               onMouseLeave={() => setIsPaused(false)}
+              onFocus={() => setIsPaused(true)}
+              onBlur={() => setIsPaused(false)}
             >
               {studioPhotos.map((photo, index) => (
                 <div
@@ -184,6 +186,7 @@ const PricingAndCabinet = () => {
                       key={i}
                       type="button"
                       onClick={() => setCurrentSlide(i)}
+                      aria-current={i === currentSlide ? 'true' : undefined}
                       className={`h-1.5 rounded-full transition-all duration-500 cursor-pointer ${
                         i === currentSlide ? 'w-5 bg-peach-200' : 'w-1.5 bg-cream-50/50 hover:bg-cream-50/80'
                       }`}
@@ -198,7 +201,7 @@ const PricingAndCabinet = () => {
           {/* Dettagli & Posizione dello studio */}
           <div className="lg:col-span-5 space-y-6">
             <div>
-              <span className="text-xs font-semibold tracking-[0.2em] uppercase text-olive-600">
+              <span className="text-xs font-semibold tracking-[0.2em] uppercase text-olive-700">
                 Adresse &amp; Accès
               </span>
               <h3 className="font-display text-2xl sm:text-3xl font-normal text-olive-900 mt-1">
@@ -272,7 +275,7 @@ const PricingAndCabinet = () => {
               {/* Card 1 */}
               <div className="p-6 bg-white/80 rounded-2xl border border-olive-line shadow-[0_8px_24px_-14px_rgba(44,51,35,0.1)] flex justify-between items-center hover:border-olive-600/40 transition-colors">
                 <div>
-                  <span className="text-xs uppercase font-semibold tracking-wider text-olive-600">
+                  <span className="text-xs uppercase font-semibold tracking-wider text-olive-700">
                     Individuel
                   </span>
                   <p className="font-display font-medium text-olive-900 text-base sm:text-lg mt-0.5">
@@ -293,7 +296,7 @@ const PricingAndCabinet = () => {
               {/* Card 2 */}
               <div className="p-6 bg-white/80 rounded-2xl border border-olive-line shadow-[0_8px_24px_-14px_rgba(44,51,35,0.1)] flex justify-between items-center hover:border-olive-600/40 transition-colors">
                 <div>
-                  <span className="text-xs uppercase font-semibold tracking-wider text-olive-600">
+                  <span className="text-xs uppercase font-semibold tracking-wider text-olive-700">
                     En duo / Couple
                   </span>
                   <p className="font-display font-medium text-olive-900 text-base sm:text-lg mt-0.5">
@@ -317,7 +320,7 @@ const PricingAndCabinet = () => {
                   href={RESALIB_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full bg-olive-600 hover:bg-olive-700 text-cream-50 py-4 px-6 rounded-full font-medium shadow-[0_8px_22px_-8px_rgba(85,99,63,0.45)] hover:shadow-[0_12px_26px_-8px_rgba(85,99,63,0.55)] transition-all duration-300 flex items-center justify-center gap-2 text-base"
+                  className="w-full bg-olive-600 hover:bg-olive-700 text-cream-50 py-4 px-6 rounded-full font-medium shadow-[0_8px_22px_-8px_rgba(163,85,46,0.45)] hover:shadow-[0_12px_26px_-8px_rgba(163,85,46,0.55)] transition-all duration-300 flex items-center justify-center gap-2 text-base"
                 >
                   <Calendar size={18} />
                   <span>Prendre rendez-vous en ligne sur Resalib</span>
