@@ -142,7 +142,7 @@ const Navbar = () => {
         {/* Desktop navigation */}
         <nav
           aria-label="Navigation principale"
-          className="hidden lg:flex items-center gap-7 text-[14px] text-olive-900/80"
+          className="hidden lg:flex items-center gap-1.5 text-[14px] text-olive-900/80"
         >
           {navLinks.map((link) => {
             const isActive = activeHref === link.href;
@@ -151,8 +151,10 @@ const Navbar = () => {
                 key={link.href}
                 href={link.href}
                 onClick={() => setActiveHref(link.href)}
-                className={`relative py-1 transition-colors duration-200 hover:text-olive-600 ${
-                  isActive ? 'font-semibold text-olive-900' : 'font-normal'
+                className={`relative px-3.5 py-1.5 rounded-full transition-all duration-300 ease-out hover:-translate-y-[1px] hover:bg-peach-100/80 hover:text-olive-700 after:content-[''] after:absolute after:bottom-0.5 after:left-1/2 after:-translate-x-1/2 after:h-[2px] after:rounded-full after:bg-olive-600 after:transition-all after:duration-300 ${
+                  isActive
+                    ? 'font-semibold text-olive-900 bg-sage-100/70 after:w-1/2'
+                    : 'font-normal after:w-0 hover:after:w-1/2'
                 }`}
               >
                 {link.label}
@@ -167,7 +169,7 @@ const Navbar = () => {
             href={RESALIB_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden sm:inline-flex items-center gap-2.5 bg-olive-600 hover:bg-olive-700 text-cream-50 px-5 py-2.5 rounded-full text-[13.5px] font-medium shadow-[0_6px_18px_-6px_rgba(85,99,63,0.45)] hover:shadow-[0_10px_22px_-6px_rgba(85,99,63,0.55)] transition-all duration-300"
+            className="hidden sm:inline-flex items-center gap-2.5 bg-olive-600 hover:bg-olive-700 hover:-translate-y-0.5 active:translate-y-0 text-cream-50 px-5 py-2.5 rounded-full text-[13.5px] font-medium shadow-[0_6px_18px_-6px_rgba(85,99,63,0.45)] hover:shadow-[0_10px_22px_-6px_rgba(85,99,63,0.55)] transition-all duration-300"
           >
             <Calendar size={15} strokeWidth={1.9} className="shrink-0" />
             <span>Prendre rendez-vous</span>
