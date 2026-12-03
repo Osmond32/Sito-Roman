@@ -1,5 +1,6 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Calendar, MapPin } from 'lucide-react';
+import LegalModal from './LegalModal';
 
 const RESALIB_URL =
   'https://www.resalib.fr/praticien/138450-romane-de-fresnoye-sexotherapeute-lille';
@@ -81,7 +82,10 @@ const BotanicalLogo = () => (
 );
 
 const Footer = () => {
+  const [legalModal, setLegalModal] = useState(null);
+
   return (
+    <>
     <footer className="mt-auto">
       {/* Upper soft band */}
       <div className="bg-[#F6E1CD]/75 border-t border-peach-200/70 py-8 px-6">
@@ -123,19 +127,44 @@ const Footer = () => {
 
       {/* Bottom olive bar */}
       <div className="bg-olive-600 text-cream-50/90 py-3.5 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 text-xs">
           <p>© {CURRENT_YEAR} Romane de Fresnoye — Tous droits réservés.</p>
-          <a
-            href={RESALIB_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-cream-50/85 hover:text-cream-50 underline underline-offset-4 transition-colors"
-          >
-            Fiche officielle Resalib
-          </a>
+          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-cream-50/90">
+            <button
+              type="button"
+              onClick={() => setLegalModal('mentions')}
+              className="hover:text-cream-50 underline underline-offset-4 transition-colors cursor-pointer"
+            >
+              Mentions légales
+            </button>
+            <span aria-hidden="true" className="opacity-50">
+              |
+            </span>
+            <button
+              type="button"
+              onClick={() => setLegalModal('privacy')}
+              className="hover:text-cream-50 underline underline-offset-4 transition-colors cursor-pointer"
+            >
+              Politique de confidentialité
+            </button>
+            <span aria-hidden="true" className="opacity-50">
+              |
+            </span>
+            <a
+              href={RESALIB_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-cream-50 underline underline-offset-4 transition-colors"
+            >
+              Fiche officielle Resalib
+            </a>
+          </div>
         </div>
       </div>
     </footer>
+
+    <LegalModal type={legalModal} onClose={() => setLegalModal(null)} />
+    </>
   );
 };
 
