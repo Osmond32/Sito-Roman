@@ -24,9 +24,9 @@ const Hero = () => {
       <div className="relative max-w-7xl mx-auto px-6 py-20 sm:py-24 lg:py-28 min-h-[460px] lg:min-h-[540px] flex items-center">
         <div className="max-w-xl space-y-6">
           <h1 className="animate-fade-up font-display text-4xl sm:text-5xl lg:text-[3.6rem] text-olive-900 font-normal leading-[1.12] tracking-[-0.02em]">
-            La sexualité ne se résume pas au corps
+            La sexualité peut parfois soulever des questions, 
             <br />
-             et aux rapports sexuels
+             des doutes ou des difficultés que l'on ne sait pas toujours comment exprimer.
           </h1>
 
           <p className="animate-fade-up animation-delay-100 text-base sm:text-lg lg:text-[1.2rem] text-olive-900/85 font-normal leading-relaxed max-w-md">

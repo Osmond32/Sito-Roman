@@ -41,24 +41,19 @@ const Profile = () => {
         <Reveal delay={140} className="md:col-span-7 space-y-5 text-center md:text-left">
           
 
-          <div className="space-y-2">
-            <h2 className="font-display text-3xl sm:text-4xl lg:text-[2.6rem] text-olive-900 font-normal leading-[1.15]">
-              Salut, moi c'est Romane.
-            </h2>
-            
-          </div>
+         
 
           <div className="space-y-3.5 text-[15px] sm:text-base text-olive-900/80 leading-relaxed max-w-xl mx-auto md:mx-0">
             <p>
               
-              J'accompagne les adultes en individuel, les couples ainsi que les adolescents
-              sur des thématiques qui couvrent la sexualité, l'intimité, la confiance en soi
-              et l'équilibre relationnel.
+             La sexualité peut être influencée par de nombreux facteurs personnels, psychologiques,
+              corporels et relationnels. À certaines périodes de la vie, des difficultés peuvent apparaître 
+              et affecter le bien-être individuel, la confiance en soi ou l'équilibre du couple. 
             </p>
         
             <p>
-              Mon envie est avant tout de vous écouter, de comprendre ensemble ce que vous vivez
-              et de vous aider à avancer à votre rythme vers une vie intime plus sereine.
+             La sexothérapie permet d'aborder ces difficultés dans un cadre d'écoute,
+              de dialogue et de respect, sans jugement ni idées préconçues. 
             </p>
           </div>
 

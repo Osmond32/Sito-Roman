@@ -33,32 +33,28 @@ const Approach = () => {
               <span className="text-xs font-semibold tracking-[0.2em] uppercase text-olive-700">
                 Mon approche
               </span>
-              <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl text-olive-900 font-normal tracking-tight leading-[1.2]">
-                La sexualité ne se résume pas{' '}
-                <span className="text-olive-600">au corps</span> ou aux rapports sexuels.
-              </h2>
+              
               <div className="w-12 h-1 bg-olive-600/80 rounded-full" />
 
               <div className="space-y-4 text-olive-900/80 font-normal leading-relaxed text-sm sm:text-base">
                 <p>
-                  Elle peut être influencée par les émotions, l&#8217;histoire personnelle, les
-                  relations, les expériences vécues et la façon dont on se perçoit.
+                  Mon approche intégrative vise à prendre en compte les différentes dimensions de votre vécu
+                  afin de mieux comprendre vos difficultés, vos besoins et vos attentes. 
                 </p>
                 <p>
-                  Mon approche intégrative vise à prendre en compte les différentes dimensions de votre
-                  vécu afin de mieux comprendre vos difficultés, vos besoins et vos attentes.
+                 Chaque personne est différente. L'accompagnement se construit à partir de votre situation,
+                 de ce que vous souhaitez aborder et de votre rythme. 
                 </p>
                 <p>
-                  Chaque personne est différente. L&#8217;accompagnement se construit à partir de votre
-                  situation, de ce que vous souhaitez aborder et de votre rythme.
+                  La sexualité ne se résume pas au corps ou aux rapports sexuels. Elle peut être influencée par les émotions, l'histoire personnelle, les relations,
+                   les expériences vécues et la façon dont on se perçoit. 
                 </p>
               </div>
 
               {/* Reassuring callout */}
               <div className="p-4 sm:p-5 rounded-2xl bg-cream-50/90 border border-olive-line/90 shadow-[0_4px_16px_-8px_rgba(44,51,35,0.08)]">
                 <p className="text-sm sm:text-base text-olive-900 font-medium italic">
-                  « Vous n&#8217;avez pas besoin d&#8217;avoir toutes les réponses avant de consulter.
-                  Vous pouvez venir simplement, avec vos questions. »
+                 “ Vous n'avez pas besoin d'avoir toutes les réponses avant de consulter. Vous pouvez venir simplement, avec vos questions.” 
                 </p>
               </div>
 
