@@ -3,6 +3,7 @@ import { X } from 'lucide-react';
 
 const RESALIB_URL =
   'https://www.resalib.fr/praticien/138450-romane-de-fresnoye-sexotherapeute-lille';
+const CONTACT_EMAIL = 'sexotherapeute@romanedefresnoye.fr';
 
 const LegalModal = ({ type, onClose }) => {
   useEffect(() => {
@@ -66,14 +67,24 @@ const LegalModal = ({ type, onClose }) => {
                 <p>
                   <strong>Romane de Fresnoye</strong> — Sexothérapeute certifiée (Institut CERFPA)
                   <br />
+                  Directrice de la publication : Romane de Fresnoye
+                  <br />
                   Statut juridique : Entrepreneur individuel (EI)
                   <br />
-                  SIREN : <strong>109 545 962</strong> — Code NAF / APE : 9609Z (Autres services
-                  personnels n.c.a.)
+                  SIRET : <strong>109 545 962 00010</strong> — Code NAF / APE : 9609Z (Autres
+                  services personnels n.c.a.)
                   <br />
                   Adresse professionnelle : 55 rue Jeanne d&#8217;Arc, 59000 Lille, France
                   <br />
-                  Contact : via la{' '}
+                  Email :{' '}
+                  <a
+                    href={`mailto:${CONTACT_EMAIL}`}
+                    className="text-olive-700 underline underline-offset-4 hover:text-olive-900"
+                  >
+                    {CONTACT_EMAIL}
+                  </a>
+                  <br />
+                  Contact &amp; rendez-vous : via la{' '}
                   <a
                     href={RESALIB_URL}
                     target="_blank"
@@ -183,8 +194,14 @@ const LegalModal = ({ type, onClose }) => {
                   Conformément à la réglementation en vigueur, vous disposez d&#8217;un droit
                   d&#8217;accès, de rectification, d&#8217;effacement et d&#8217;opposition
                   concernant les données vous concernant. Vous pouvez exercer ces droits en
-                  contactant Romane de Fresnoye via sa fiche Resalib, ou introduire une réclamation
-                  auprès de la{' '}
+                  contactant Romane de Fresnoye par email à{' '}
+                  <a
+                    href={`mailto:${CONTACT_EMAIL}`}
+                    className="text-olive-700 underline underline-offset-4 hover:text-olive-900"
+                  >
+                    {CONTACT_EMAIL}
+                  </a>{' '}
+                  ou via sa fiche Resalib, ou introduire une réclamation auprès de la{' '}
                   <a
                     href="https://www.cnil.fr/"
                     target="_blank"
