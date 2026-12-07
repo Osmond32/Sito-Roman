@@ -21,7 +21,7 @@ const domains = [
     alt: 'Accompagnement des adolescents',
   },
   {
-    title: 'Sexualité',
+    title: 'Individuel',
     description:
       'Baisse de désir, blocages ou difficultés sexuelles : comprendre et avancer à votre rythme.',
     image: sexualiteImg,
